@@ -1,0 +1,45 @@
+SAP--->It is an German company name
+
+fullform is Systems Applications and products in data processing
+ERP stands for Enterprise Resource Planning
+
+SAP create solution that help other companies to function more effecieny(ERP software)
+SAP is a leader in the software market and it is really big
+
+SAP is recognized as a global leader for soo many companies
+
+ERP is a system to manage the entire company
+ERP handles in Finance,Sales and distribution(SDman Resources(HRoduction planning(PP),material managemen(MMontrolling
+
+ERP integrates all business process takes place in the company
+Benefits  of ERP-->
+-->higher productivity
+-->less complexity
+--> better insights
+-->high security
+
+
+The starting of SAP
+--> In 1972  a group of 5members from IBM decide to start thos SAP
+--> The R/1 which means R stands for Realtime and 1stands for  one ier architecture
+-->r/1 is only suppoted for accounting DOS
+-->40 customers
+
+-->In 1979 it has 2layers architecture
+-->lot of modules
+-->multiple languages and currencies
+-->2200 customer
+
+SAP Introduced
+In 1992 it has R/m stands for 3layers architecture------database layer,application layer and presentation layer
+-->presentation layer SAP GUI(Graphical User Interface)
+--> all business functionalities
+--> 15000 customers
+
+
+In 2004 SAP ERP also calles as ECC
+--> it has 3layered architecture
+--> 24000 customers
+
+In 2015 SAP s/4 HANA
+-->FIORI
